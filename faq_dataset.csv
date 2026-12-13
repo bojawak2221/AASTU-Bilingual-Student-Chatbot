@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 id,language,category,question,answer,provenance
 1,English,Registration,How can I register for a semester?,Contact the official AASTU academic office for the current registration procedure.,Synthetic
 2,English,Registration,What documents are needed for registration?,Check the latest official registration notice for required documents.,Synthetic
@@ -50,7 +49,6 @@ id,language,category,question,answer,provenance
 48,Afaan Oromoo,Library,Kitaaba liqeeffadhe dheeressuun ni danda'amaa?,Seera dheeressuu yeroo liqeeffannaa hojjettoota mana kitaabaa gaafadhu.,Synthetic
 49,Afaan Oromoo,Student ID,Kaaridii barataa akkamittan argadha?,Adeemsa kaardii barataa waajjira tajaajila barattootaa gaafadhu.,Synthetic
 50,Afaan Oromoo,Academic Support,Gargaarsa barnootaa eessaa argadha?,Gorsa barnootaaf department kee ykn gorsaa barnootaa qunnami.,Synthetic
-=======
 id,language,category,question,answer,provenance
 1,English,Registration,How can I register for a semester?,Contact the official AASTU academic office for the current registration procedure.,Synthetic
 2,English,Registration,What documents are needed for registration?,Check the latest official registration notice for required documents.,Synthetic
@@ -102,4 +100,3 @@ id,language,category,question,answer,provenance
 48,Afaan Oromoo,Library,Kitaaba liqeeffadhe dheeressuun ni danda'amaa?,Seera dheeressuu yeroo liqeeffannaa hojjettoota mana kitaabaa gaafadhu.,Synthetic
 49,Afaan Oromoo,Student ID,Kaaridii barataa akkamittan argadha?,Adeemsa kaardii barataa waajjira tajaajila barattootaa gaafadhu.,Synthetic
 50,Afaan Oromoo,Academic Support,Gargaarsa barnootaa eessaa argadha?,Gorsa barnootaaf department kee ykn gorsaa barnootaa qunnami.,Synthetic
->>>>>>> 3b09ed5d16ddb7fa368e9954367556d94a12ee03
