@@ -1,4 +1,11 @@
+<<<<<<< HEAD
 
 pandas
 scikit-learn
 streamlit
+=======
+
+pandas
+scikit-learn
+streamlit
+>>>>>>> 3b09ed5d16ddb7fa368e9954367556d94a12ee03
