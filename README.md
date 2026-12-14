@@ -127,3 +127,14 @@ The prototype provides a foundation for further research and development of bili
 
 ## 13. Academic Disclaimer
 This system is developed for educational and research purposes only. It is not an official AASTU service. Users should verify important information through official university channels.
+## 14. GitHub Repository
+
+The complete project source code, dataset, experiment notebook, and evaluation files are available here:
+
+**GitHub:** https://github.com/bojawak2221/AASTU-Bilingual-Student-Chatbot
+
+## 15. Data Source
+
+**Data Source Type: Synthetic Dataset**
+
+The FAQ dataset was created for academic and experimental purposes. It contains illustrative questions and answers in English and Afaan Oromoo. The dataset is not collected from an official AASTU database or verified university records. Therefore, chatbot responses should not be treated as official university information.
